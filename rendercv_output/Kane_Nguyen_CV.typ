@@ -6,7 +6,7 @@
   name: "Kane Nguyen",
   title: "Kane Nguyen - CV",
   footer: context { [#emph[Kane Nguyen -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in May 2026] ],
+  top-note: [ #emph[Last updated in Nov 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "us-letter",
@@ -80,72 +80,92 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 5,
-    day: 27,
+    month: 11,
+    day: 29,
   ),
 )
 
 
 = Kane Nguyen
 
+  #headline([AI-native Fullstack Engineer])
+
 #connections(
   [#connection-with-icon("location-dot")[Ho Chi Minh City, Vietnam]],
   [#link("mailto:nguyenxuankha5371@gmail.com", icon: false, if-underline: false, if-color: false)[#connection-with-icon("envelope")[nguyenxuankha5371\@gmail.com]]],
   [#link("tel:+84-915-421-830", icon: false, if-underline: false, if-color: false)[#connection-with-icon("phone")[0915 421 830]]],
   [#link("https://kanenguyen.com/", icon: false, if-underline: false, if-color: false)[#connection-with-icon("link")[kanenguyen.com]]],
-  [#link("https://linkedin.com/in/nguyenxuankha5371", icon: false, if-underline: false, if-color: false)[#connection-with-icon("linkedin")[nguyenxuankha5371]]],
+  [#link("https://linkedin.com/in/kha-nguyen-29732a209", icon: false, if-underline: false, if-color: false)[#connection-with-icon("linkedin")[kha-nguyen-29732a209]]],
   [#link("https://github.com/KaneNguyen03", icon: false, if-underline: false, if-color: false)[#connection-with-icon("github")[KaneNguyen03]]],
 )
 
 
 == Summary
 
-Fullstack Developer with 2+ years of experience shipping production React (Next.js) and Node.js (NestJS) systems in fintech SaaS. Proven track record of optimizing data pipelines for 1M+ records (90\% faster), building AP automation features, and collaborating cross-border with teams in Singapore and Korea. Passionate about AI agentic workflows and MCP systems.
+AI-native Fullstack Engineer. I direct a team of coding agents: builder agents write the code, a separate Claude Opus agent reviews it, and nothing merges until CI and that reviewer both pass. Before that, 3 years of production experience across teams in Vietnam, Singapore and Korea: an AP automation platform that processes 4M+ e-invoices a month at Bizzi, a real-time chat and video backend at Cigro, and a canvas annotation workspace at Axpara.
+
+== Projects
+
+#regular-entry(
+  [
+    #strong[#link("https://github.com/KaneNguyen03/moon-rabbit-tea-garden")[Moon Rabbit Tea Garden]]
+
+    #summary[A cozy idle game for phones in Unity 6 and C\#, built by coding agents.]
+
+    - One GitHub issue is one story and one pull request; a builder agent writes the change and hands over real command output
+
+    - A separate Claude Opus agent reviews each diff on its own checkout and posts a verdict; merges need green CI and an approved review
+
+  ],
+  [
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[#link("https://arcade.tropicalphim.com")[Neon Arcade]]
+
+    #summary[Five original mini-games in one hub, written in Rust and compiled to WebAssembly on macroquad.]
+
+  ],
+  [
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[#link("https://github.com/not-fl3/macroquad/pull/1089")[macroquad fix]]
+
+    #summary[Reported and fixed a bug where a font atlas that grows mid-frame deleted a texture still used by queued text.]
+
+  ],
+  [
+  ],
+)
 
 == Experience
 
 #regular-entry(
   [
-    #strong[Bizzi], Fullstack Engineer
+    #strong[Bizzi], Software Engineer (Fullstack)
 
-    - Build AP automation features (invoice capture, approvals, payments) with Node.js\/TypeScript services and React dashboards
+    - B-eInvoice, an enterprise AP automation platform processing 4M+ e-invoices a month for Masan Consumer, Wincommerce, GS25 and KingFoodMart
 
-    - Implemented role-based access control, audit logging, and secure document storage for enterprise compliance
+    - Refactored the Report Service with database streaming and async chunked processing, cutting export time for 1M+ record datasets from 45 minutes to 5 (89\% faster, \~9× throughput)
 
-    - Optimized invoice export performance from 45 minutes to 5 minutes through data pipeline optimization
+    - Built the 3-Way Matching UI for invoice-PO-GR reconciliation, used daily by AP teams before payment approval
 
-    - Processed and optimized data pipelines handling 1M+ records, achieving 90\% faster processing
+    - Owned the Processing and Validation Services: XML\/PDF invoice parsing and automated compliance validation rules
 
-    - Collaborated cross-border with teams in Singapore and Korea on fintech product development
+    - Architected a unified GraphQL schema layer and webhook endpoints for multi-client integrations
+
+    - Designed the Admin Configuration Panel so non-engineering teams self-serve vendor settings and PO parsing rules
 
   ],
   [
     Ho Chi Minh City, Vietnam
 
-    Jan 2023 – present
-
-    
-
-    3 years 5 months
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Cigro], Software Engineer
-
-    - Integrated Sendbird chat and Firebase push notifications for real-time communication features
-
-    - Implemented BullMQ background job processing for asynchronous task handling
-
-    - Built real-time notification system for user engagement
-
-  ],
-  [
-    Singapore (Remote)
-
-    June 2023 – June 2024
+    Nov 2025 – Nov 2026
 
     
 
@@ -156,42 +176,59 @@ Fullstack Developer with 2+ years of experience shipping production React (Next.
 
 #regular-entry(
   [
-    #strong[Axpara], Software Engineer
+    #strong[Cigro], Software Engineer (Fullstack)
 
-    - Developed canvas annotation tool for collaborative document review
+    - Built a real-time chat and video backend with NestJS, WebSockets and the Sendbird SDK for EveryTalk, a P2P communication platform
 
-    - Improved engineer workflow productivity by 30\% through tool optimization
+    - Integrated Firebase for call signaling and handled React reconnection and call-state UI on the frontend
+
+    - Delivered IAP payment flows end to end
 
   ],
   [
-    Korea (Remote)
-
-    Jan 2023 – Jan 2024
+    Aug 2025 – Nov 2025
 
     
 
-    1 year 1 month
+    4 months
 
   ],
 )
 
 #regular-entry(
   [
-    #strong[EveryTalk], Fullstack Developer
+    #strong[FSoft], Frontend Engineering Intern
 
-    - Built real-time 1-1 chat system with WebSocket integration
-
-    - Implemented video call system for peer-to-peer communication
+    - Developed enterprise frontend modules with React and React Query, contributing to component architecture and the data-fetching layer
 
   ],
   [
-    Vietnam
-
-    June 2022 – June 2023
+    Dec 2023 – June 2024
 
     
 
-    1 year 1 month
+    7 months
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Axpara], Frontend Engineer
+
+    - Built an image annotation workspace in React 18 and HTML5 Canvas with sub-50ms interaction latency on high-resolution blueprints (Project Claritas)
+
+    - Centralized annotation state with Redux Toolkit and gated admin features with client-side RBAC
+
+    - 30\% increase in on-site engineer productivity by removing manual defect cataloging
+
+  ],
+  [
+    Sept 2022 – Nov 2023
+
+    
+
+    1 year 3 months
 
   ],
 )
@@ -200,32 +237,52 @@ Fullstack Developer with 2+ years of experience shipping production React (Next.
 
 #education-entry(
   [
-    #strong[FPT University], Software Engineering
+    #strong[FSB], Engineering
+
+    - In progress, expected Nov 2027
 
   ],
   [
-    2020 – 2024
+    Apr 2026 – Nov 2027
 
   ],
   degree-column: [
-    #strong[Bachelor]
+    #strong[MSE]
   ],
 )
 
+#education-entry(
+  [
+    #strong[FPT University], Software Engineering
+
+    - GPA 3.21\/4, Honors (Distinction)
+
+  ],
+  [
+    Sept 2020 – June 2024
+
+  ],
+  degree-column: [
+    #strong[BSE]
+  ],
+)
+
+== Certifications
+
+- #link("https://www.credly.com/badges/4169d8df-6e83-41ed-a9c4-9a5246bfc991/public_url")[AWS Certified Solutions Architect – Associate (SAA-C03)], Amazon Web Services, Nov 2026
+
 == Skills
 
-#strong[Languages:] TypeScript, JavaScript, C\#, Java, Go
+#strong[Languages:] TypeScript, JavaScript, C\#, Go, Rust
 
-#strong[Backend:] Node.js, NestJS, Express, .NET, GraphQL, REST APIs
+#strong[Frontend:] React, Next.js, React Query, Redux, Zustand, Tailwind CSS, Angular, HTML5 Canvas
 
-#strong[Frontend:] React, Next.js, Tailwind CSS, Redux, HTML, CSS
+#strong[Backend:] Node.js, NestJS, Express, Fastify, GraphQL, REST APIs, WebSockets, Microservices
 
-#strong[Database:] PostgreSQL, MongoDB, MySQL, Redis
+#strong[Data:] PostgreSQL, MongoDB, MySQL, Redis
 
-#strong[DevOps & Cloud:] Docker, Nginx, AWS, Grafana, Prometheus, Git
+#strong[Cloud & DevOps:] AWS, Docker, Nginx, Grafana, Prometheus, Git
 
-#strong[Architecture:] Microservices, CQRS, Saga Pattern, Event-Driven, Clean Architecture
+#strong[Games:] Unity 6, macroquad, WebAssembly
 
-#strong[AI & Emerging:] MCP, LangChain, LangGraph, RAG, AI Agent Workflows
-
-#strong[Practices:] Agile \/ Scrum, CI\/CD, TDD, SDLC, OOP, SOLID, DDD
+#strong[Architecture:] CQRS, Saga Pattern, Clean Architecture
