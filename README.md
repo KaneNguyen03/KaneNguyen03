@@ -1,45 +1,54 @@
-# Hi, I'm Kane Nguyen 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/a/title-dark.svg">
+  <img src="assets/a/title-light.svg" width="100%" alt="Kane Nguyen. AI-native Fullstack Engineer. I direct coding agents. A separate agent reviews.">
+</picture>
 
-**Fullstack Engineer @ Bizzi** · Fintech SaaS · Building AI agentic workflows & MCP systems
+I'm Kane, an AI-native Fullstack Engineer in Ho Chi Minh City. I direct a team of coding agents. Builder agents write the code. A separate Claude Opus agent reviews it. Nothing merges until CI and that reviewer both pass.
 
-[kanenguyen.com](https://www.kanenguyen.com) · [LinkedIn](https://www.linkedin.com/in/kha-nguyen-29732a209) · [Email](mailto:nguyenxuankha5371@gmail.com) · [GitHub](https://github.com/kanenguyen03)
+Below are things you can play right now.
 
----
+<img src="assets/a/stage-arcade.svg" width="100%" alt="Stage 1-1: Neon Arcade">
 
-## About
+**[Neon Arcade](https://arcade.tropicalphim.com)** is five original mini-games in one hub. It is written in Rust, compiled to WebAssembly, and built on [macroquad](https://github.com/not-fl3/macroquad). It runs in the browser. The source is private.
 
-Fullstack Engineer with **3 years** shipping production React/Next.js and Node.js/NestJS systems. Currently maintaining and scaling an **IPA fintech platform** that processes **4M+ e-invoices/month** for enterprises like Masan Consumer, Wincommerce, and GS25. Cross-border experience with teams in Singapore and Korea. Honors graduate of FPT University, currently pursuing a Master's in Engineering at FSB (expected 2027).
+**[Insert coin: arcade.tropicalphim.com](https://arcade.tropicalphim.com)**
 
-Passionate about **AI agentic workflows**, **MCP servers**, and using AI-assisted tooling (Cursor, Copilot) to ship faster.
+<img src="assets/a/stage-rabbit.svg" width="100%" alt="Stage 1-2: Moon Rabbit Tea Garden">
 
-## Experience
+**[Moon Rabbit Tea Garden](https://github.com/KaneNguyen03/moon-rabbit-tea-garden)** is a cozy idle game for phones, made in Unity 6 and C#. Moon rabbits run a tea and mochi garden that keeps earning while you are away. It speaks Vietnamese and English.
 
-| | | |
-|---|---|---|
-| **🏢 Bizzi** — Software Engineer (Fullstack) | Fintech SaaS · Vietnam | 45min → 5min invoice export (9× throughput) · 3-Way Matching UI · 4M+ invoices/mo pipeline |
-| **🌏 Cigro** — Software Engineer (Fullstack) | Singapore | Real-time chat/video (EveryTalk) with Sendbird & Firebase · IAP payment flows |
-| **💻 FSoft** — Frontend Engineering Intern | Vietnam | React + React Query enterprise modules · Data-fetching architecture |
-| **🎨 Axpara** — Software Engineer (Frontend) | Korea | Canvas annotation tool · Sub-50ms interaction latency · +30% engineer productivity |
+**[Play the web build](https://kanenguyen03.github.io/moon-rabbit-tea-garden/)** · **[Read the source](https://github.com/KaneNguyen03/moon-rabbit-tea-garden)**
 
-## Tech Stack
+Coding agents build it, and the whole process is public. One GitHub issue is one story and one pull request. A builder agent writes the change and hands over real command output. A separate Claude Opus agent reviews the diff on its own checkout, takes its own screenshots, and posts a verdict. [PR #255](https://github.com/KaneNguyen03/moon-rabbit-tea-garden/pull/255) shows a full round: a pass with one condition, a fix-up, then a second review. The rules are in [CLAUDE.md](https://github.com/KaneNguyen03/moon-rabbit-tea-garden/blob/main/CLAUDE.md) and the [QA brief](https://github.com/KaneNguyen03/moon-rabbit-tea-garden/blob/main/docs/studio/brief-qa.md).
 
-<img src="https://skillicons.dev/icons?i=ts,js,cs,go,nodejs,nestjs,express,graphql&theme=dark" alt="Languages & Backend" />
-<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,html,css&theme=dark" alt="Frontend" />
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,docker,aws,git&theme=dark" alt="Infra & Cloud" />
+<img src="assets/a/stage-party.svg" width="100%" alt="Party: how I play">
 
-`OOP` `SOLID` `DDD` `Clean Architecture` `CQRS` `Microservices` `Event-Driven` `Agile/Scrum` `CI/CD` `TDD`
+<img src="assets/a/party.svg" width="100%" alt="Kane briefs builder agents. Builders open a pull request. A separate Claude Opus agent reviews it. Changes go back to the builders. Main takes a merge only with green CI and a QA pass.">
 
-## AI & Agentic Workflows
+1. I write the brief: one issue, one list of acceptance checks.
+2. Builder agents write the code and the tests, then open the pull request.
+3. A different agent reviews it cold. It runs the checks again and does not take the builder's word.
+4. It merges on green CI and an approved review. Builders and reviewers never merge.
 
-Exploring **Model Context Protocol (MCP)**, **LangChain/LangGraph**, and agentic RAG pipelines — building tool-use architectures for LLMs and autonomous agents that plan, execute, and self-correct.
+The agents write the code. I own the brief, the review bar, and the call to ship.
 
-- [agentic-rag-for-dummies](https://github.com/KaneNguyen03/agentic-rag-for-dummies) — a minimal Agentic RAG built with LangGraph
-- [awesome-claude-skills](https://github.com/KaneNguyen03/awesome-claude-skills) — a curated list of Claude Skills and tools
+<img src="assets/a/stage-upstream.svg" width="100%" alt="Bonus stage: upstream fix">
 
-<br clear="both"/>
+macroquad had a text bug. When a font atlas grows in the middle of a frame, text queued earlier in that frame draws from a texture that was already deleted. I [reported it (#1088)](https://github.com/not-fl3/macroquad/issues/1088) and [sent a fix (#1089)](https://github.com/not-fl3/macroquad/pull/1089) that deletes the old texture at the end of the frame. The fix is open for review.
 
----
+<img src="assets/a/stage-save.svg" width="100%" alt="Save file: previous runs">
 
-<sub>💡 Open to collaboration on AI/MCP projects, open-source contributions, and fintech solutions. · <img src="https://komarev.com/ghpvc/?username=kanenguyen03&color=blue&style=flat&label=views" alt="Profile Views" valign="middle" /></sub>
+- **Bizzi**, Software Engineer (Fullstack). Nov 2025 to Nov 2026. An AP automation platform that processes 4M+ e-invoices a month. I moved report exports to streaming and chunked processing: 45 minutes down to 5 for 1M+ record datasets. I built the 3-Way Matching screen that AP teams use before they approve a payment.
+- **Cigro**, Software Engineer (Fullstack). Aug 2025 to Nov 2025. A real-time chat and video backend for EveryTalk on NestJS, WebSockets and Sendbird.
+- **FSoft**, Frontend Engineering Intern. Dec 2023 to Jun 2024. Enterprise modules in React and React Query.
+- **Axpara**, Frontend Engineer. Sep 2022 to Nov 2023. An image annotation workspace in React 18 and Canvas, with sub-50ms interaction on high-resolution blueprints.
+
+Items collected: [AWS Certified Solutions Architect – Associate (SAA-C03)](https://www.credly.com/badges/4169d8df-6e83-41ed-a9c4-9a5246bfc991/public_url), Nov 2026. Bachelor of Software Engineering, FPT University, with honors.
+
+<img src="assets/a/stage-continue.svg" width="100%" alt="Continue? Player 2">
+
+Building something with agents, or a small game? Player 2 is welcome.
+
+**[kanenguyen.com](https://kanenguyen.com)** · **[Email](mailto:nguyenxuankha5371@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/kha-nguyen-29732a209)**
+
+<sub>Every image here is an SVG committed in <a href="assets/a">assets/a</a> and generated by <a href="assets/src/build_a.py">build_a.py</a>. No third-party widgets.</sub>

@@ -4,109 +4,142 @@
 - Email: [nguyenxuankha5371@gmail.com](mailto:nguyenxuankha5371@gmail.com)
 - Location: Ho Chi Minh City, Vietnam
 - Website: [kanenguyen.com](https://kanenguyen.com/)
-- LinkedIn: [nguyenxuankha5371](https://linkedin.com/in/nguyenxuankha5371)
+- LinkedIn: [kha-nguyen-29732a209](https://linkedin.com/in/kha-nguyen-29732a209)
 - GitHub: [KaneNguyen03](https://github.com/KaneNguyen03)
 
 
 # Summary
-Fullstack Developer with 2+ years of experience shipping production React (Next.js) and Node.js (NestJS) systems in fintech SaaS. Proven track record of optimizing data pipelines for 1M+ records (90% faster), building AP automation features, and collaborating cross-border with teams in Singapore and Korea. Passionate about AI agentic workflows and MCP systems.
+AI-native Fullstack Engineer. I direct a team of coding agents: builder agents write the code, a separate Claude Opus agent reviews it, and nothing merges until CI and that reviewer both pass. Before that, 3 years of production experience across teams in Vietnam, Singapore and Korea: an AP automation platform that processes 4M+ e-invoices a month at Bizzi, a real-time chat and video backend at Cigro, and a canvas annotation workspace at Axpara.
+
+# Projects
+## **[Moon Rabbit Tea Garden](https://github.com/KaneNguyen03/moon-rabbit-tea-garden)**
+
+A cozy idle game for phones in Unity 6 and C#, built by coding agents.
+
+- One GitHub issue is one story and one pull request; a builder agent writes the change and hands over real command output
+
+- A separate Claude Opus agent reviews each diff on its own checkout and posts a verdict; merges need green CI and an approved review
+
+
+
+## **[Neon Arcade](https://arcade.tropicalphim.com)**
+
+Five original mini-games in one hub, written in Rust and compiled to WebAssembly on macroquad.
+
+
+
+## **[macroquad fix](https://github.com/not-fl3/macroquad/pull/1089)**
+
+Reported and fixed a bug where a font atlas that grows mid-frame deleted a texture still used by queued text.
+
+
 
 # Experience
-## **Bizzi**, Fullstack Engineer
+## **Bizzi**, Software Engineer (Fullstack)
 
 Ho Chi Minh City, Vietnam
 
-Jan 2023 – present
-
-
-
-3 years 5 months
-
-- Build AP automation features (invoice capture, approvals, payments) with Node.js/TypeScript services and React dashboards
-
-- Implemented role-based access control, audit logging, and secure document storage for enterprise compliance
-
-- Optimized invoice export performance from 45 minutes to 5 minutes through data pipeline optimization
-
-- Processed and optimized data pipelines handling 1M+ records, achieving 90% faster processing
-
-- Collaborated cross-border with teams in Singapore and Korea on fintech product development
-
-
-
-## **Cigro**, Software Engineer
-
-Singapore (Remote)
-
-June 2023 – June 2024
+Nov 2025 – Nov 2026
 
 
 
 1 year 1 month
 
-- Integrated Sendbird chat and Firebase push notifications for real-time communication features
+- B-eInvoice, an enterprise AP automation platform processing 4M+ e-invoices a month for Masan Consumer, Wincommerce, GS25 and KingFoodMart
 
-- Implemented BullMQ background job processing for asynchronous task handling
+- Refactored the Report Service with database streaming and async chunked processing, cutting export time for 1M+ record datasets from 45 minutes to 5 (89% faster, ~9× throughput)
 
-- Built real-time notification system for user engagement
+- Built the 3-Way Matching UI for invoice-PO-GR reconciliation, used daily by AP teams before payment approval
 
+- Owned the Processing and Validation Services: XML/PDF invoice parsing and automated compliance validation rules
 
+- Architected a unified GraphQL schema layer and webhook endpoints for multi-client integrations
 
-## **Axpara**, Software Engineer
-
-Korea (Remote)
-
-Jan 2023 – Jan 2024
+- Designed the Admin Configuration Panel so non-engineering teams self-serve vendor settings and PO parsing rules
 
 
 
-1 year 1 month
+## **Cigro**, Software Engineer (Fullstack)
 
-- Developed canvas annotation tool for collaborative document review
-
-- Improved engineer workflow productivity by 30% through tool optimization
+Aug 2025 – Nov 2025
 
 
 
-## **EveryTalk**, Fullstack Developer
+4 months
 
-Vietnam
+- Built a real-time chat and video backend with NestJS, WebSockets and the Sendbird SDK for EveryTalk, a P2P communication platform
 
-June 2022 – June 2023
+- Integrated Firebase for call signaling and handled React reconnection and call-state UI on the frontend
+
+- Delivered IAP payment flows end to end
 
 
 
-1 year 1 month
+## **FSoft**, Frontend Engineering Intern
 
-- Built real-time 1-1 chat system with WebSocket integration
+Dec 2023 – June 2024
 
-- Implemented video call system for peer-to-peer communication
+
+
+7 months
+
+- Developed enterprise frontend modules with React and React Query, contributing to component architecture and the data-fetching layer
+
+
+
+## **Axpara**, Frontend Engineer
+
+Sept 2022 – Nov 2023
+
+
+
+1 year 3 months
+
+- Built an image annotation workspace in React 18 and HTML5 Canvas with sub-50ms interaction latency on high-resolution blueprints (Project Claritas)
+
+- Centralized annotation state with Redux Toolkit and gated admin features with client-side RBAC
+
+- 30% increase in on-site engineer productivity by removing manual defect cataloging
 
 
 
 # Education
+## **FSB**, Engineering
+
+**MSE**
+
+
+Apr 2026 – Nov 2027
+
+- In progress, expected Nov 2027
+
+
+
 ## **FPT University**, Software Engineering
 
-**Bachelor**
+**BSE**
 
 
-2020 – 2024
+Sept 2020 – June 2024
+
+- GPA 3.21/4, Honors (Distinction)
 
 
+
+# Certifications
+- [AWS Certified Solutions Architect – Associate (SAA-C03)](https://www.credly.com/badges/4169d8df-6e83-41ed-a9c4-9a5246bfc991/public_url), Amazon Web Services, Nov 2026
 
 # Skills
-**Languages:** TypeScript, JavaScript, C#, Java, Go
+**Languages:** TypeScript, JavaScript, C#, Go, Rust
 
-**Backend:** Node.js, NestJS, Express, .NET, GraphQL, REST APIs
+**Frontend:** React, Next.js, React Query, Redux, Zustand, Tailwind CSS, Angular, HTML5 Canvas
 
-**Frontend:** React, Next.js, Tailwind CSS, Redux, HTML, CSS
+**Backend:** Node.js, NestJS, Express, Fastify, GraphQL, REST APIs, WebSockets, Microservices
 
-**Database:** PostgreSQL, MongoDB, MySQL, Redis
+**Data:** PostgreSQL, MongoDB, MySQL, Redis
 
-**DevOps & Cloud:** Docker, Nginx, AWS, Grafana, Prometheus, Git
+**Cloud & DevOps:** AWS, Docker, Nginx, Grafana, Prometheus, Git
 
-**Architecture:** Microservices, CQRS, Saga Pattern, Event-Driven, Clean Architecture
+**Games:** Unity 6, macroquad, WebAssembly
 
-**AI & Emerging:** MCP, LangChain, LangGraph, RAG, AI Agent Workflows
-
-**Practices:** Agile / Scrum, CI/CD, TDD, SDLC, OOP, SOLID, DDD
+**Architecture:** CQRS, Saga Pattern, Clean Architecture

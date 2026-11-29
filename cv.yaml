@@ -2,83 +2,103 @@ cv:
   name: Kane Nguyen
   location: Ho Chi Minh City, Vietnam
   email: nguyenxuankha5371@gmail.com
+  headline: AI-native Fullstack Engineer
   phone: "+84915421830"
   website: https://kanenguyen.com
   social_networks:
     - network: LinkedIn
-      username: nguyenxuankha5371
+      username: kha-nguyen-29732a209
     - network: GitHub
       username: KaneNguyen03
 
   sections:
     summary:
-      - "Fullstack Developer with 2+ years of experience shipping production React (Next.js) and Node.js (NestJS) systems in fintech SaaS. Proven track record of optimizing data pipelines for 1M+ records (90% faster), building AP automation features, and collaborating cross-border with teams in Singapore and Korea. Passionate about AI agentic workflows and MCP systems."
+      - "AI-native Fullstack Engineer. I direct a team of coding agents: builder agents write the code, a separate Claude Opus agent reviews it, and nothing merges until CI and that reviewer both pass. Before that, 3 years of production experience across teams in Vietnam, Singapore and Korea: an AP automation platform that processes 4M+ e-invoices a month at Bizzi, a real-time chat and video backend at Cigro, and a canvas annotation workspace at Axpara."
+
+    projects:
+      - name: "[Moon Rabbit Tea Garden](https://github.com/KaneNguyen03/moon-rabbit-tea-garden)"
+        summary: "A cozy idle game for phones in Unity 6 and C#, built by coding agents."
+        highlights:
+          - "One GitHub issue is one story and one pull request; a builder agent writes the change and hands over real command output"
+          - "A separate Claude Opus agent reviews each diff on its own checkout and posts a verdict; merges need green CI and an approved review"
+      - name: "[Neon Arcade](https://arcade.tropicalphim.com)"
+        summary: "Five original mini-games in one hub, written in Rust and compiled to WebAssembly on macroquad."
+      - name: "[macroquad fix](https://github.com/not-fl3/macroquad/pull/1089)"
+        summary: "Reported and fixed a bug where a font atlas that grows mid-frame deleted a texture still used by queued text."
 
     experience:
       - company: Bizzi
-        position: Fullstack Engineer
+        position: Software Engineer (Fullstack)
         location: Ho Chi Minh City, Vietnam
-        start_date: 2023-01
-        end_date: present
+        start_date: 2025-11
+        end_date: 2026-11
         highlights:
-          - "Build AP automation features (invoice capture, approvals, payments) with Node.js/TypeScript services and React dashboards"
-          - "Implemented role-based access control, audit logging, and secure document storage for enterprise compliance"
-          - "Optimized invoice export performance from 45 minutes to 5 minutes through data pipeline optimization"
-          - "Processed and optimized data pipelines handling 1M+ records, achieving 90% faster processing"
-          - "Collaborated cross-border with teams in Singapore and Korea on fintech product development"
+          - "B-eInvoice, an enterprise AP automation platform processing 4M+ e-invoices a month for Masan Consumer, Wincommerce, GS25 and KingFoodMart"
+          - "Refactored the Report Service with database streaming and async chunked processing, cutting export time for 1M+ record datasets from 45 minutes to 5 (89% faster, ~9× throughput)"
+          - "Built the 3-Way Matching UI for invoice-PO-GR reconciliation, used daily by AP teams before payment approval"
+          - "Owned the Processing and Validation Services: XML/PDF invoice parsing and automated compliance validation rules"
+          - "Architected a unified GraphQL schema layer and webhook endpoints for multi-client integrations"
+          - "Designed the Admin Configuration Panel so non-engineering teams self-serve vendor settings and PO parsing rules"
 
       - company: Cigro
-        position: Software Engineer
-        location: Singapore (Remote)
-        start_date: 2023-06
+        position: Software Engineer (Fullstack)
+        start_date: 2025-08
+        end_date: 2025-11
+        highlights:
+          - "Built a real-time chat and video backend with NestJS, WebSockets and the Sendbird SDK for EveryTalk, a P2P communication platform"
+          - "Integrated Firebase for call signaling and handled React reconnection and call-state UI on the frontend"
+          - "Delivered IAP payment flows end to end"
+
+      - company: FSoft
+        position: Frontend Engineering Intern
+        start_date: 2023-12
         end_date: 2024-06
         highlights:
-          - "Integrated Sendbird chat and Firebase push notifications for real-time communication features"
-          - "Implemented BullMQ background job processing for asynchronous task handling"
-          - "Built real-time notification system for user engagement"
+          - "Developed enterprise frontend modules with React and React Query, contributing to component architecture and the data-fetching layer"
 
       - company: Axpara
-        position: Software Engineer
-        location: Korea (Remote)
-        start_date: 2023-01
-        end_date: 2024-01
+        position: Frontend Engineer
+        start_date: 2022-09
+        end_date: 2023-11
         highlights:
-          - "Developed canvas annotation tool for collaborative document review"
-          - "Improved engineer workflow productivity by 30% through tool optimization"
-
-      - company: EveryTalk
-        position: Fullstack Developer
-        location: Vietnam
-        start_date: 2022-06
-        end_date: 2023-06
-        highlights:
-          - "Built real-time 1-1 chat system with WebSocket integration"
-          - "Implemented video call system for peer-to-peer communication"
+          - "Built an image annotation workspace in React 18 and HTML5 Canvas with sub-50ms interaction latency on high-resolution blueprints (Project Claritas)"
+          - "Centralized annotation state with Redux Toolkit and gated admin features with client-side RBAC"
+          - "30% increase in on-site engineer productivity by removing manual defect cataloging"
 
     education:
+      - institution: FSB
+        area: Engineering
+        degree: MSE
+        start_date: 2026-04
+        end_date: 2027-11
+        highlights:
+          - "In progress, expected Nov 2027"
       - institution: FPT University
         area: Software Engineering
-        degree: Bachelor
-        start_date: 2020
-        end_date: 2024
+        degree: BSE
+        start_date: 2020-09
+        end_date: 2024-06
+        highlights:
+          - "GPA 3.21/4, Honors (Distinction)"
+
+    certifications:
+      - bullet: "[AWS Certified Solutions Architect – Associate (SAA-C03)](https://www.credly.com/badges/4169d8df-6e83-41ed-a9c4-9a5246bfc991/public_url), Amazon Web Services, Nov 2026"
 
     skills:
       - label: Languages
-        details: TypeScript, JavaScript, C#, Java, Go
-      - label: Backend
-        details: Node.js, NestJS, Express, .NET, GraphQL, REST APIs
+        details: TypeScript, JavaScript, C#, Go, Rust
       - label: Frontend
-        details: React, Next.js, Tailwind CSS, Redux, HTML, CSS
-      - label: Database
+        details: React, Next.js, React Query, Redux, Zustand, Tailwind CSS, Angular, HTML5 Canvas
+      - label: Backend
+        details: Node.js, NestJS, Express, Fastify, GraphQL, REST APIs, WebSockets, Microservices
+      - label: Data
         details: PostgreSQL, MongoDB, MySQL, Redis
-      - label: DevOps & Cloud
-        details: Docker, Nginx, AWS, Grafana, Prometheus, Git
+      - label: Cloud & DevOps
+        details: AWS, Docker, Nginx, Grafana, Prometheus, Git
+      - label: Games
+        details: Unity 6, macroquad, WebAssembly
       - label: Architecture
-        details: Microservices, CQRS, Saga Pattern, Event-Driven, Clean Architecture
-      - label: AI & Emerging
-        details: MCP, LangChain, LangGraph, RAG, AI Agent Workflows
-      - label: Practices
-        details: Agile / Scrum, CI/CD, TDD, SDLC, OOP, SOLID, DDD
+        details: CQRS, Saga Pattern, Clean Architecture
 
 design:
   theme: classic
