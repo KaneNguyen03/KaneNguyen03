@@ -22,6 +22,7 @@ query($login: String!) {
       }
       commitContributionsByRepository(maxRepositories: 100) {
         repository {
+          isPrivate
           languages(first: 20, orderBy: {field: SIZE, direction: DESC}) {
             totalSize edges { size node { name } }
           }
@@ -66,7 +67,7 @@ def streaks(days):
     return current, longest
 
 
-def summarize(c, private_visible):
+def summarize(c):
     days = [
         {"date": d["date"], "count": d["contributionCount"], "level": LEVELS[d["contributionLevel"]]}
         for w in c["contributionCalendar"]["weeks"] for d in w["contributionDays"]
@@ -85,7 +86,7 @@ def summarize(c, private_visible):
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "from": c["startedAt"][:10],
         "to": c["endedAt"][:10],
-        "private_visible": private_visible,
+        "private_visible": any(r["repository"]["isPrivate"] for r in c["commitContributionsByRepository"]),
         "contributions": c["contributionCalendar"]["totalContributions"],
         "commits": c["totalCommitContributions"],
         "pull_requests": c["totalPullRequestContributions"],
@@ -106,14 +107,14 @@ def main():
     stats = None
     if personal:
         try:
-            stats = summarize(query(personal), True)
+            stats = summarize(query(personal))
         except Exception as error:
             print(f"PROFILE_STATS_TOKEN did not work ({error.__class__.__name__}); falling back to GITHUB_TOKEN")
     if stats is None:
-        stats = summarize(query(os.environ["GITHUB_TOKEN"]), False)
+        stats = summarize(query(os.environ["GITHUB_TOKEN"]))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     tmp = OUT.with_suffix(".tmp")
-    tmp.write_text(json.dumps(stats, separators=(",", ":")) + "\n")
+    tmp.write_text(json.dumps(stats, separators=(",", ":")) + "\n", encoding="utf-8")
     tmp.replace(OUT)
     print(f"{stats['contributions']} contributions, private visible: {stats['private_visible']}")
 
@@ -122,4 +123,16 @@ if __name__ == "__main__":
     assert streaks([{"count": c} for c in [1, 1, 0, 1, 1, 1, 0]]) == (3, 3)
     assert streaks([{"count": c} for c in [1, 1, 1, 0, 1, 0, 0]]) == (0, 3)
     assert streaks([{"count": c} for c in [1, 0, 1, 1]]) == (2, 2)
+    sample = {
+        "startedAt": "2026-01-01T00:00:00Z", "endedAt": "2026-01-01T23:59:59Z",
+        "totalCommitContributions": 1, "totalPullRequestContributions": 0,
+        "totalPullRequestReviewContributions": 0, "restrictedContributionsCount": 0,
+        "contributionCalendar": {"totalContributions": 1, "weeks": [{"contributionDays": [
+            {"date": "2026-01-01", "contributionCount": 1, "contributionLevel": "FIRST_QUARTILE"}]}]},
+        "commitContributionsByRepository": [{"repository": {"isPrivate": False, "languages": {
+            "totalSize": 0, "edges": []}}, "contributions": {"totalCount": 1}}],
+    }
+    assert summarize(sample)["private_visible"] is False
+    sample["commitContributionsByRepository"][0]["repository"]["isPrivate"] = True
+    assert summarize(sample)["private_visible"] is True
     main()

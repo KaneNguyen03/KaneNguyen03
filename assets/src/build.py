@@ -138,7 +138,10 @@ def stats(c, s):
     desktop.append(t(22, 436, "Languages by commits", 18, c["ink"], weight=600))
     phone.append(t(22, 438, "Languages by commits", 22, c["ink"], weight=600))
     langs = s["languages"]
-    scale = math.ceil(max(p for _, p in langs) / 10) * 10
+    scale = max(10, math.ceil(max((p for _, p in langs), default=0) / 10) * 10)
+    if not langs:
+        desktop.append(t(22, 475, "No language data for this period", 17, c["muted"]))
+        phone.append(t(22, 477, "No language data for this period", 22, c["muted"]))
     for i, (name, pct) in enumerate(langs):
         col, row = divmod(i, 3)
         x, y = 22 + 430 * col, 470 + 30 * row
@@ -238,13 +241,16 @@ def stack(c):
 
 
 def main():
-    s = json.loads((ROOT / "stats.json").read_text())
+    s = json.loads((ROOT / "stats.json").read_text(encoding="utf-8"))
     for theme, c in THEMES.items():
         for name, content in [("header", header(c)), ("stats", stats(c, s)), ("pipeline", pipeline(c)),
                               ("stack", stack(c))]:
-            (ROOT / f"{name}-{theme}.svg").write_text(content)
+            (ROOT / f"{name}-{theme}.svg").write_text(content, encoding="utf-8")
             print(f"{name}-{theme}.svg: {len(content)} bytes")
 
 
 if __name__ == "__main__":
+    sample = json.loads((ROOT / "stats.json").read_text(encoding="utf-8"))
+    assert "No language data" in stats(THEMES["light"], {**sample, "languages": []})
+    assert "No language data" not in stats(THEMES["light"], {**sample, "languages": [["Rust", 0.0]]})
     main()

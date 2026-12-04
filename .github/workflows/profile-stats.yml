@@ -10,16 +10,32 @@ on:
       - .github/workflows/profile-stats.yml
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: profile-stats-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
-  refresh:
+  check:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch stats with the read-only job token
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 assets/src/fetch_stats.py
+      - name: Draw SVGs
+        run: python3 assets/src/build.py
+
+  refresh:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - name: Fetch stats
@@ -30,7 +46,6 @@ jobs:
       - name: Draw SVGs
         run: python3 assets/src/build.py
       - name: Commit if changed
-        if: github.event_name != 'pull_request'
         run: |
           git add assets/*.svg assets/stats.json
           if git diff --cached --quiet; then exit 0; fi
