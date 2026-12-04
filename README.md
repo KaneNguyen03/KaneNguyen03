@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Kane Nguyen, AI-native fullstack engineer, Ho Chi Minh City. Required checks on poke-life main: lint, typecheck, unit, build, planted-defects and qa-review, passed at 62ed98c.">
+  <img src="assets/header-light.svg" width="100%" alt="Kane Nguyen, AI-native fullstack engineer, Ho Chi Minh City. Six of the 18 required checks on poke-life main, as they passed on pull request #44 at commit 62ed98c: lint, typecheck, unit, build, planted-defects and qa-review.">
 </picture>
 
-I build with Claude Code agents. Builder agents write the code, a separate Claude Opus 5.5 agent reviews it, and `main` takes a merge only when CI and that reviewer both pass. Before agents, I spent three years on production teams in Vietnam, Singapore and Korea.
+I build with Claude Code agents. Builder agents write the code and a separate Claude Opus 5.5 agent reviews it. On poke-life, `main` takes a merge only when CI and that reviewer both pass. Before agents, I spent three years on production teams in Vietnam, Singapore and Korea.
 
 **[kanenguyen.com](https://kanenguyen.com)** · **[LinkedIn](https://www.linkedin.com/in/kha-nguyen-29732a209)** · **[Email](mailto:nguyenxuankha5371@gmail.com)**
 
@@ -18,7 +18,7 @@ Agents push as my account, so their commits count here. The November spike is wh
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
-  <img src="assets/pipeline-light.svg" width="100%" alt="A coordinator agent writes a brief. A Claude Code builder agent works in its own worktree. GitHub Actions runs lint, tests and planted bugs. A separate Opus 5.5 QA agent reviews in a fresh clone. The coordinator merges only on green CI plus the qa-review status. Requested changes loop back to the builder.">
+  <img src="assets/pipeline-light.svg" width="100%" alt="A coordinator agent writes a brief. A Claude Code builder agent works in its own worktree. GitHub Actions runs lint, tests and planted bugs. A separate Opus 5.5 QA agent reviews in a fresh clone. On poke-life, the coordinator merges only on green CI plus the qa-review status. Requested changes loop back to the builder.">
 </picture>
 
 1. **Brief.** One GitHub issue, one pull request, one list of acceptance checks. A coordinator agent starts each builder and reviewer through Orca, in its own git worktree ([agent pipeline](https://github.com/KaneNguyen03/poke-life/blob/main/docs/process/agent-pipeline.md#roles-and-steps)).
@@ -33,16 +33,16 @@ I set the rules the agents are held to, and I decide what gets built.
 
 - [poke-life #44](https://github.com/KaneNguyen03/poke-life/pull/44): one full round. Review, fixes, re-review, then *Independent QA passed at 62ed98c*.
 - [Moon Rabbit #255](https://github.com/KaneNguyen03/moon-rabbit-tea-garden/pull/255): a pass with one condition, a fix-up, then a second review.
-- [Skill trials](https://github.com/KaneNguyen03/poke-life/blob/main/evals/skills/README.md): on replayed pull requests, Claude Code with the four project skills scored 10/10, and 5/10 and 7/10 without them, one run per arm.
+- [Skill trials](https://github.com/KaneNguyen03/poke-life/blob/main/evals/skills/README.md): on two replayed pull-request tasks, Claude Code with the four project skills plus `AGENTS.md` and `CLAUDE.md` scored 10/10, and 5/10 and 7/10 without them, one run per arm.
 - [Golden set](https://github.com/KaneNguyen03/retro-wasm-arcade/blob/main/evals/runs/2026-11-27/results.md): 15 arcade bug fixes graded by hidden tests. With and without my agent guidance, Opus 5.5 passed 15 of 15. The guidance, written for newer code than the cases use, doubled the cost: $8.00 against $4.09. A nine-case set made from real bugs is next.
 - [Core tests](https://github.com/KaneNguyen03/moon-rabbit-tea-garden#readme): Moon Rabbit's game logic compiles without Unity, so CI runs its 1,055 tests in about two seconds.
 - [QA logs](https://github.com/KaneNguyen03/poke-life/blob/main/docs/quality/README.md): every CI run's test reports and every review log go to a `qa-logs` branch that is never rewritten, because GitHub deletes run logs after 90 days. Test results are also grouped by feature in an Allure report ([#41](https://github.com/KaneNguyen03/poke-life/pull/41)). Live-scenario videos are [in review](https://github.com/KaneNguyen03/poke-life/pull/45).
 
 ## Projects
 
-- **[Neon Arcade](https://arcade.tropicalphim.com)**. Five original mini-games in one hub. Rust compiled to WebAssembly on macroquad, on Cloudflare Pages with a Workers API. [Source](https://github.com/KaneNguyen03/retro-wasm-arcade) · [38 merged PRs](https://github.com/KaneNguyen03/retro-wasm-arcade/pulls?q=is%3Apr+is%3Amerged)
-- **[Moon Rabbit Tea Garden](https://github.com/KaneNguyen03/moon-rabbit-tea-garden)**. A cozy idle game for phones in Unity 6 and C#, in Vietnamese and English. [Play the web build](https://kanenguyen03.github.io/moon-rabbit-tea-garden/) · [64 merged PRs](https://github.com/KaneNguyen03/moon-rabbit-tea-garden/pulls?q=is%3Apr+is%3Amerged)
-- **[poke-life v2](https://github.com/KaneNguyen03/poke-life)**. Poke bowl ordering with live calorie and price totals, rebuilt one pull request at a time on NestJS, React 19 and Postgres. The harness above lives here. [39 merged PRs](https://github.com/KaneNguyen03/poke-life/pulls?q=is%3Apr+is%3Amerged)
+- **[Neon Arcade](https://arcade.tropicalphim.com)**. Five original mini-games in one hub. Rust compiled to WebAssembly on macroquad, on Cloudflare Pages with a Workers API. [Source](https://github.com/KaneNguyen03/retro-wasm-arcade) · [merged PRs](https://github.com/KaneNguyen03/retro-wasm-arcade/pulls?q=is%3Apr+is%3Amerged)
+- **[Moon Rabbit Tea Garden](https://github.com/KaneNguyen03/moon-rabbit-tea-garden)**. A cozy idle game for phones in Unity 6 and C#, in Vietnamese and English. [Play the web build](https://kanenguyen03.github.io/moon-rabbit-tea-garden/) · [merged PRs](https://github.com/KaneNguyen03/moon-rabbit-tea-garden/pulls?q=is%3Apr+is%3Amerged)
+- **[poke-life v2](https://github.com/KaneNguyen03/poke-life)**. Poke bowl ordering with live calorie and price totals, rebuilt one pull request at a time on NestJS, React 19 and Postgres. The harness above lives here. [merged PRs](https://github.com/KaneNguyen03/poke-life/pulls?q=is%3Apr+is%3Amerged)
 - **macroquad text fix**. A font atlas that grew mid-frame deleted a texture that queued text still used. [Issue #1088](https://github.com/not-fl3/macroquad/issues/1088) · [fix #1089](https://github.com/not-fl3/macroquad/pull/1089), open for review.
 
 ## Stack

@@ -10,10 +10,10 @@ SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
 THEMES = {
     "light": dict(bg="#f6f7f9", card="#ffffff", line="#dde2ea", ink="#141a26", muted="#5b6578",
-                  accent="#3b63d6", ok="#1a7f37", wait="#b7791f",
+                  accent="#3b63d6", ok="#1a7f37",
                   ramp=["#eceff4", "#9db4f2", "#6a8de8", "#3b63d6", "#2443a8"]),
     "dark": dict(bg="#10151f", card="#161d2a", line="#283245", ink="#e7ebf2", muted="#97a2b6",
-                 accent="#7b9dff", ok="#3fb950", wait="#d29922",
+                 accent="#7b9dff", ok="#3fb950",
                  ramp=["#1d2533", "#2a4a9c", "#3d69ce", "#6892f2", "#b1c7ff"]),
 }
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
@@ -48,34 +48,27 @@ def check(x, y, c):
 
 
 def header(c):
-    h = 264
+    h = 290
     checks = ["lint", "typecheck", "unit", "build", "planted-defects", "qa-review"]
-    css = []
     body = [box(1, 1, W - 2, h - 2, c, fill=c["bg"]),
-            t(40, 104, "Kane Nguyen", 54, c["ink"], weight=650),
-            t(42, 146, "AI-native fullstack engineer", 25, c["muted"]),
-            t(42, 182, "Ho Chi Minh City", 25, c["muted"]),
-            box(472, 24, 384, 216, c)]
-    desktop = [t(492, 56, "poke-life/main · required checks", 17, c["muted"], "m")]
-    phone = [t(492, 58, "poke-life/main", 22, c["muted"], "m")]
+            t(40, 117, "Kane Nguyen", 54, c["ink"], weight=650),
+            t(42, 159, "AI-native fullstack engineer", 25, c["muted"]),
+            t(42, 195, "Ho Chi Minh City", 25, c["muted"]),
+            box(472, 24, 384, 242, c)]
+    desktop = [t(492, 56, "poke-life PR #44 at 62ed98c", 17, c["muted"], "m"),
+               t(492, 252, "6 of 18 required checks on main", 15, c["muted"], "m")]
+    phone = [t(492, 58, "poke-life #44", 22, c["muted"], "m"),
+             t(492, 254, "6 of 18 · 62ed98c", 22, c["muted"], "m")]
     for i, name in enumerate(checks):
         y = 74 + 26 * i
-        at = 8 + 7 * i
-        css.append(f"@keyframes p{i}{{0%,{at}%{{opacity:1}}{at + .5}%,100%{{opacity:0}}}}"
-                   f"@keyframes c{i}{{0%,{at}%{{opacity:0}}{at + .5}%,100%{{opacity:1}}}}")
-        body.append(f'<g style="animation:p{i} 9s infinite;opacity:0">'
-                    f'<circle cx="502" cy="{y + 12}" r="6" fill="none" stroke="{c["wait"]}" stroke-width="3"/></g>')
-        body.append(f'<g style="animation:c{i} 9s infinite">{check(502, y + 12, c)}</g>')
+        body.append(check(502, y + 12, c))
         weight = 600 if name == "qa-review" else 400
         desktop.append(t(522, y + 18, name, 17, c["ink"], "m", weight))
         phone.append(t(522, y + 19, name, 22, c["ink"], "m", weight))
-    last = 74 + 26 * 5
-    desktop.append(t(836, last + 18, "passed at 62ed98c", 15, c["ok"], "m", anchor="end"))
-    phone.append(t(836, last + 19, "62ed98c", 22, c["ok"], "m", anchor="end"))
     body.append(layers(desktop, phone))
-    label = ("Kane Nguyen, AI-native fullstack engineer, Ho Chi Minh City. Required checks on poke-life main: "
-             "lint, typecheck, unit, build, planted-defects and qa-review, passed at 62ed98c.")
-    return svg(h, "".join(body), label, "".join(css))
+    label = ("Kane Nguyen, AI-native fullstack engineer, Ho Chi Minh City. Six of the 18 required checks on poke-life main, "
+             "as they passed on pull request #44 at commit 62ed98c: lint, typecheck, unit, build, planted-defects and qa-review.")
+    return svg(h, "".join(body), label)
 
 
 def cells(days):
@@ -204,7 +197,7 @@ def pipeline(c):
                 f'fill="{c["accent"]}"/>{t(base[0], base[1] + 6, "PR", 15, c["card"], "m", 700, "middle")}</g>')
     label = ("How I ship with agents: a coordinator agent writes a brief, a Claude Code builder agent works in its own worktree, "
              "GitHub Actions runs lint, tests and planted bugs, a separate Opus 5.5 QA agent reviews in a fresh clone, "
-             "and the coordinator merges only on green CI plus the qa-review status. Requested changes loop back to the builder.")
+             "and on poke-life the coordinator merges only on green CI plus the qa-review status. Requested changes loop back to the builder.")
     return svg(h, "".join(body), label, css)
 
 
