@@ -18,13 +18,13 @@ A cozy idle game for phones in Unity 6 and C#, built by coding agents.
 
 - One GitHub issue is one story and one pull request; a builder agent writes the change and hands over real command output
 
-- A separate Claude Opus agent reviews each diff on its own checkout and posts a verdict; merges need green CI and an approved review
+- A separate Claude Opus agent reviews each diff on its own checkout and posts a verdict; since 28 Nov 2026 the project's merge rule, a process and not branch protection, is green CI plus an approved QA verdict
 
 
 
 ## **[Neon Arcade](https://arcade.tropicalphim.com)**
 
-Five original mini-games in one hub, written in Rust and compiled to WebAssembly on macroquad.
+A free game hub that runs in the browser, with online play in some of its games, written in Rust and compiled to WebAssembly on macroquad.
 
 
 

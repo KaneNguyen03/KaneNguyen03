@@ -6,7 +6,7 @@
   name: "Kane Nguyen",
   title: "Kane Nguyen - CV",
   footer: context { [#emph[Kane Nguyen -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Nov 2026] ],
+  top-note: [ #emph[Last updated in Dec 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "us-letter",
@@ -80,8 +80,8 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 11,
-    day: 29,
+    month: 12,
+    day: 20,
   ),
 )
 
@@ -114,7 +114,7 @@ AI-native Fullstack Engineer. I direct a team of coding agents: builder agents w
 
     - One GitHub issue is one story and one pull request; a builder agent writes the change and hands over real command output
 
-    - A separate Claude Opus agent reviews each diff on its own checkout and posts a verdict; merges need green CI and an approved review
+    - A separate Claude Opus agent reviews each diff on its own checkout and posts a verdict; since 28 Nov 2026 the project's merge rule, a process and not branch protection, is green CI plus an approved QA verdict
 
   ],
   [
@@ -125,7 +125,7 @@ AI-native Fullstack Engineer. I direct a team of coding agents: builder agents w
   [
     #strong[#link("https://arcade.tropicalphim.com")[Neon Arcade]]
 
-    #summary[Five original mini-games in one hub, written in Rust and compiled to WebAssembly on macroquad.]
+    #summary[A free game hub that runs in the browser, with online play in some of its games, written in Rust and compiled to WebAssembly on macroquad.]
 
   ],
   [
