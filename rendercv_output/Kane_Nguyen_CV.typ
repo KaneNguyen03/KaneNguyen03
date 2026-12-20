@@ -6,7 +6,7 @@
   name: "Kane Nguyen",
   title: "Kane Nguyen - CV",
   footer: context { [#emph[Kane Nguyen -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Nov 2026] ],
+  top-note: [ #emph[Last updated in Dec 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "us-letter",
@@ -80,8 +80,8 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 11,
-    day: 29,
+    month: 12,
+    day: 20,
   ),
 )
 
@@ -102,7 +102,7 @@
 
 == Summary
 
-AI-native Fullstack Engineer. I direct a team of coding agents: builder agents write the code, a separate Claude Opus agent reviews it, and nothing merges until CI and that reviewer both pass. Before that, 3 years of production experience across teams in Vietnam, Singapore and Korea: an AP automation platform that processes 4M+ e-invoices a month at Bizzi, a real-time chat and video backend at Cigro, and a canvas annotation workspace at Axpara.
+AI-native Fullstack Engineer. I direct a team of coding agents: builder agents write the code, a separate Claude Opus agent reviews it, and the merge rule is that CI and that reviewer both pass. Before that, 3 years of production experience across teams in Vietnam, Singapore and Korea: an AP automation platform that processes 4M+ e-invoices a month at Bizzi, a real-time chat and video backend at Cigro, and a canvas annotation workspace at Axpara.
 
 == Projects
 
@@ -114,7 +114,7 @@ AI-native Fullstack Engineer. I direct a team of coding agents: builder agents w
 
     - One GitHub issue is one story and one pull request; a builder agent writes the change and hands over real command output
 
-    - A separate Claude Opus agent reviews each diff on its own checkout and posts a verdict; merges need green CI and an approved review
+    - A separate Claude Opus agent reviews the diff on its own checkout and posts a verdict; since 28 Nov 2026 the project's merge rule, a process and not branch protection, is green CI plus an approved QA verdict
 
   ],
   [
@@ -125,7 +125,7 @@ AI-native Fullstack Engineer. I direct a team of coding agents: builder agents w
   [
     #strong[#link("https://arcade.tropicalphim.com")[Neon Arcade]]
 
-    #summary[Five original mini-games in one hub, written in Rust and compiled to WebAssembly on macroquad.]
+    #summary[A free game hub that runs in the browser, with online play in some of its games, written in Rust and compiled to WebAssembly on macroquad.]
 
   ],
   [
@@ -136,7 +136,7 @@ AI-native Fullstack Engineer. I direct a team of coding agents: builder agents w
   [
     #strong[#link("https://github.com/not-fl3/macroquad/pull/1089")[macroquad fix]]
 
-    #summary[Reported and fixed a bug where a font atlas that grows mid-frame deleted a texture still used by queued text.]
+    #summary[Reported a bug where a font atlas that grows mid-frame deleted a texture still used by queued text, and wrote the fix, open for review upstream.]
 
   ],
   [
