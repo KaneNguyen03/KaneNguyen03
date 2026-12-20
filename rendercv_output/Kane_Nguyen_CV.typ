@@ -102,7 +102,7 @@
 
 == Summary
 
-AI-native Fullstack Engineer. I direct a team of coding agents: builder agents write the code, a separate Claude Opus agent reviews it, and nothing merges until CI and that reviewer both pass. Before that, 3 years of production experience across teams in Vietnam, Singapore and Korea: an AP automation platform that processes 4M+ e-invoices a month at Bizzi, a real-time chat and video backend at Cigro, and a canvas annotation workspace at Axpara.
+AI-native Fullstack Engineer. I direct a team of coding agents: builder agents write the code, a separate Claude Opus agent reviews it, and the merge rule is that CI and that reviewer both pass. Before that, 3 years of production experience across teams in Vietnam, Singapore and Korea: an AP automation platform that processes 4M+ e-invoices a month at Bizzi, a real-time chat and video backend at Cigro, and a canvas annotation workspace at Axpara.
 
 == Projects
 
@@ -114,7 +114,7 @@ AI-native Fullstack Engineer. I direct a team of coding agents: builder agents w
 
     - One GitHub issue is one story and one pull request; a builder agent writes the change and hands over real command output
 
-    - A separate Claude Opus agent reviews each diff on its own checkout and posts a verdict; since 28 Nov 2026 the project's merge rule, a process and not branch protection, is green CI plus an approved QA verdict
+    - A separate Claude Opus agent reviews the diff on its own checkout and posts a verdict; since 28 Nov 2026 the project's merge rule, a process and not branch protection, is green CI plus an approved QA verdict
 
   ],
   [
@@ -136,7 +136,7 @@ AI-native Fullstack Engineer. I direct a team of coding agents: builder agents w
   [
     #strong[#link("https://github.com/not-fl3/macroquad/pull/1089")[macroquad fix]]
 
-    #summary[Reported and fixed a bug where a font atlas that grows mid-frame deleted a texture still used by queued text.]
+    #summary[Reported a bug where a font atlas that grows mid-frame deleted a texture still used by queued text, and wrote the fix, open for review upstream.]
 
   ],
   [
