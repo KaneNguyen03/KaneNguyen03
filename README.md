@@ -38,6 +38,16 @@ I set the rules the agents are held to, and I decide what gets built.
 - [Core tests](https://github.com/KaneNguyen03/moon-rabbit-tea-garden#readme): Moon Rabbit's game logic compiles without Unity, so CI runs its 1,055 tests in about two seconds.
 - [QA logs](https://github.com/KaneNguyen03/poke-life/blob/main/docs/quality/README.md): every CI run's test reports and every review log go to a `qa-logs` branch that is never rewritten, because GitHub deletes run logs after 90 days. Test results are also grouped by feature in an Allure report ([#41](https://github.com/KaneNguyen03/poke-life/pull/41)). Live-scenario videos can be attached to that report since [#45](https://github.com/KaneNguyen03/poke-life/pull/45), merged on 4 Dec 2026.
 
+## AI projects
+
+Five AI projects I am building in the open; none has a public demo yet.
+
+- **[Countersign Desk](https://github.com/KaneNguyen03/countersign-desk)**. A ticket-triage agent for a made-up tea shop that may act only through its own MCP server. So far the server: 13 tools, each call checked against a table of roles, and a page where a person signs exactly the proposal that will run ([MCP server](https://github.com/KaneNguyen03/countersign-desk/blob/main/docs/mcp.md)). Building; an agent's sign-in is in review.
+- **[Contact Sheet](https://github.com/KaneNguyen03/contact-sheet)**. Search over 4,000 openly licensed street-food photos by words, by a photo or both, with answers that cite them. So far: a golden set of queries, an eval harness with committed results for two baselines, and a page for labelling by hand ([results](https://github.com/KaneNguyen03/contact-sheet/blob/main/docs/evals/results.md)). Building; no search method yet.
+- **[Fair Copy](https://github.com/KaneNguyen03/fair-copy)**. Reads invoices and receipts into validated data and sends doubtful fields to a person. So far: a schema with readers for the numbers and dates of four countries, and a generator of papers with exact truth, Vietnamese VAT invoices among them ([generator](https://github.com/KaneNguyen03/fair-copy/blob/main/docs/generator.md)). Building; no accuracy figure yet.
+- **[Bantam SQL](https://github.com/KaneNguyen03/bantam-sql)**. A small open-weights model fine-tuned to write SQL, measured against frontier models on accuracy, latency and cost. So far: the approved [plan](https://github.com/KaneNguyen03/bantam-sql/blob/main/docs/plan.md), CI and design mock-ups. Just begun.
+- **[Kickout Lane](https://github.com/KaneNguyen03/kickout-lane)**. A visual inspection line in the browser that passes, fails or holds each part and says why. Just begun: the repository holds its README and licence.
+
 ## Projects
 
 - **[Neon Arcade](https://arcade.tropicalphim.com)**. A free game hub that runs in the browser, with online play in some of its games. Rust compiled to WebAssembly on macroquad, on Cloudflare Pages with a Workers API. [Source](https://github.com/KaneNguyen03/retro-wasm-arcade) · [merged PRs](https://github.com/KaneNguyen03/retro-wasm-arcade/pulls?q=is%3Apr+is%3Amerged)
