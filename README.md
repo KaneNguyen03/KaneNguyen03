@@ -38,6 +38,14 @@ I set the rules the agents are held to, and I decide what gets built.
 - [Core tests](https://github.com/KaneNguyen03/moon-rabbit-tea-garden#readme): Moon Rabbit's game logic compiles without Unity, so CI runs its 1,055 tests in about two seconds.
 - [QA logs](https://github.com/KaneNguyen03/poke-life/blob/main/docs/quality/README.md): every CI run's test reports and every review log go to a `qa-logs` branch that is never rewritten, because GitHub deletes run logs after 90 days. Test results are also grouped by feature in an Allure report ([#41](https://github.com/KaneNguyen03/poke-life/pull/41)). Live-scenario videos can be attached to that report since [#45](https://github.com/KaneNguyen03/poke-life/pull/45), merged on 4 Dec 2026.
 
+## AI projects
+
+Three AI projects I am building in the open; none has a public demo yet.
+
+- **[Countersign Desk](https://github.com/KaneNguyen03/countersign-desk)**. A ticket-triage agent for a made-up tea shop that will act only through its own MCP server. Today: [the server](https://github.com/KaneNguyen03/countersign-desk/blob/main/docs/mcp.md), with 13 tools, each call checked against a table of roles, OAuth sign-in for an MCP client, and a page where a person signs exactly the proposal that will run. Not yet: the agent itself.
+- **[Contact Sheet](https://github.com/KaneNguyen03/contact-sheet)**. Will search 4,000 openly licensed street-food photos by words, by a photo or both, and answer with citations. Today: [committed eval results](https://github.com/KaneNguyen03/contact-sheet/blob/main/docs/evals/results.md) for two baselines over a golden set of queries. Not yet: a search method.
+- **[Fair Copy](https://github.com/KaneNguyen03/fair-copy)**. Will read invoices and receipts into validated data and send doubtful fields to a person. Today: [a generator](https://github.com/KaneNguyen03/fair-copy/blob/main/docs/generator.md) of papers with exact truth, Vietnamese VAT invoices among them. Not yet: an accuracy figure on a test set.
+
 ## Projects
 
 - **[Neon Arcade](https://arcade.tropicalphim.com)**. A free game hub that runs in the browser, with online play in some of its games. Rust compiled to WebAssembly on macroquad, on Cloudflare Pages with a Workers API. [Source](https://github.com/KaneNguyen03/retro-wasm-arcade) · [merged PRs](https://github.com/KaneNguyen03/retro-wasm-arcade/pulls?q=is%3Apr+is%3Amerged)
