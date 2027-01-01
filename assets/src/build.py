@@ -153,7 +153,7 @@ def stats(c, s):
 
 def pipeline(c):
     h = 292
-    nodes = [("Brief", "one issue,", "its checks", "one issue", "coordinator", "coordinator"),
+    nodes = [("Brief", "one task,", "its checks", "one task", "coordinator", "coordinator"),
              ("Build", "Claude Code,", "own worktree", "Claude Code", "builder agent", "builder"),
              ("CI", "lint, tests,", "planted bugs", "lint, tests", "GitHub Actions", "Actions"),
              ("Review", "Opus 5.5,", "fresh clone", "Opus 5.5", "QA agent", "QA agent"),
