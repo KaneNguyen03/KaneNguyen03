@@ -12,7 +12,7 @@ I build with Claude Code agents. Builder agents write the code and a separate Cl
   <img src="assets/stats-light.svg" width="100%" alt="Contributions, commits, pull requests and reviews over the last 12 months, the current streak, a contribution calendar and languages by commits.">
 </picture>
 
-Agents push as my account, so their commits count here. The November spike is when Moon Rabbit, the arcade and the poke-life rebuild started. A [GitHub Action](.github/workflows/profile-stats.yml) redraws these numbers every day from GitHub's API.
+Agents push as my account, so their commits count here. The November spike is when several projects started, Neon Arcade and the poke-life rebuild among them. A [GitHub Action](.github/workflows/profile-stats.yml) redraws these numbers every day from GitHub's API.
 
 ## How I ship with agents
 
@@ -32,10 +32,8 @@ I set the rules the agents are held to, and I decide what gets built.
 ### What you can check
 
 - [poke-life #44](https://github.com/KaneNguyen03/poke-life/pull/44): one full round. Review, fixes, re-review, then *Independent QA passed at 62ed98c*.
-- [Moon Rabbit #255](https://github.com/KaneNguyen03/moon-rabbit-tea-garden/pull/255): a pass with one condition, a fix-up, then a second review.
 - [Skill trials](https://github.com/KaneNguyen03/poke-life/blob/main/evals/skills/README.md): on two replayed pull-request tasks, Claude Code with the four project skills plus `AGENTS.md` and `CLAUDE.md` scored 10/10, and 5/10 and 7/10 without them, one run per arm.
 - [Golden set](https://github.com/KaneNguyen03/retro-wasm-arcade/blob/main/evals/runs/2026-11-27/results.md): 15 arcade bug fixes graded by hidden tests. With and without my agent guidance, Opus 5.5 passed 15 of 15. The guidance, written for newer code than the cases use, doubled the cost: $8.00 against $4.09. A nine-case set made from real bugs is next.
-- [Core tests](https://github.com/KaneNguyen03/moon-rabbit-tea-garden#readme): Moon Rabbit's game logic compiles without Unity, so CI runs its 1,055 tests in about two seconds.
 - [QA logs](https://github.com/KaneNguyen03/poke-life/blob/main/docs/quality/README.md): every CI run's test reports and every review log go to a `qa-logs` branch that is never rewritten, because GitHub deletes run logs after 90 days. Test results are also grouped by feature in an Allure report ([#41](https://github.com/KaneNguyen03/poke-life/pull/41)). Live-scenario videos can be attached to that report since [#45](https://github.com/KaneNguyen03/poke-life/pull/45), merged on 4 Dec 2026.
 
 ## AI projects
@@ -49,7 +47,6 @@ Three AI projects I am building in the open; none has a public demo yet.
 ## Projects
 
 - **[Neon Arcade](https://arcade.tropicalphim.com)**. A free game hub that runs in the browser, with online play in some of its games. Rust compiled to WebAssembly on macroquad, on Cloudflare Pages with a Workers API. [Source](https://github.com/KaneNguyen03/retro-wasm-arcade) · [merged PRs](https://github.com/KaneNguyen03/retro-wasm-arcade/pulls?q=is%3Apr+is%3Amerged)
-- **[Moon Rabbit Tea Garden](https://github.com/KaneNguyen03/moon-rabbit-tea-garden)**. A cozy idle game for phones in Unity 6 and C#, in Vietnamese and English. [Play the web build](https://kanenguyen03.github.io/moon-rabbit-tea-garden/) · [merged PRs](https://github.com/KaneNguyen03/moon-rabbit-tea-garden/pulls?q=is%3Apr+is%3Amerged)
 - **[poke-life v2](https://github.com/KaneNguyen03/poke-life)**. Poke bowl ordering with live calorie and price totals, rebuilt one pull request at a time on NestJS, React 19 and Postgres. The harness above lives here. [merged PRs](https://github.com/KaneNguyen03/poke-life/pulls?q=is%3Apr+is%3Amerged)
 - **macroquad text fix**. A font atlas that grew mid-frame deleted a texture that queued text still used. [Issue #1088](https://github.com/not-fl3/macroquad/issues/1088) · [fix #1089](https://github.com/not-fl3/macroquad/pull/1089), open for review.
 
