@@ -6,7 +6,7 @@
   name: "Kane Nguyen",
   title: "Kane Nguyen - CV",
   footer: context { [#emph[Kane Nguyen -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Dec 2026] ],
+  top-note: [ #emph[Last updated in Jan 2027] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "us-letter",
@@ -79,9 +79,9 @@
   entries-highlights-space-between-items: 0cm,
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
-    year: 2026,
-    month: 12,
-    day: 20,
+    year: 2027,
+    month: 1,
+    day: 2,
   ),
 )
 
@@ -108,13 +108,13 @@ AI-native Fullstack Engineer. I direct a team of coding agents: builder agents w
 
 #regular-entry(
   [
-    #strong[#link("https://github.com/KaneNguyen03/moon-rabbit-tea-garden")[Moon Rabbit Tea Garden]]
+    #strong[#link("https://github.com/KaneNguyen03/poke-life")[Poke Life v2]]
 
-    #summary[A cozy idle game for phones in Unity 6 and C\#, built by coding agents.]
+    #summary[A 2024 poke bowl ordering app, being rebuilt by coding agents in NestJS, Prisma, PostgreSQL and React 19.]
 
-    - One GitHub issue is one story and one pull request; a builder agent writes the change and hands over real command output
+    - Each section of the build plan is one pull request; a builder agent writes the change and hands over real command output
 
-    - A separate Claude Opus agent reviews the diff on its own checkout and posts a verdict; since 28 Nov 2026 the project's merge rule, a process and not branch protection, is green CI plus an approved QA verdict
+    - A separate Claude Opus agent reviews the diff on its own checkout and posts a verdict; branch protection requires green CI and a status set only after that review passes
 
   ],
   [
