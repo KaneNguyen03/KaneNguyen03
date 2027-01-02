@@ -12,13 +12,13 @@
 AI-native Fullstack Engineer. I direct a team of coding agents: builder agents write the code, a separate Claude Opus agent reviews it, and the merge rule is that CI and that reviewer both pass. Before that, 3 years of production experience across teams in Vietnam, Singapore and Korea: an AP automation platform that processes 4M+ e-invoices a month at Bizzi, a real-time chat and video backend at Cigro, and a canvas annotation workspace at Axpara.
 
 # Projects
-## **[Moon Rabbit Tea Garden](https://github.com/KaneNguyen03/moon-rabbit-tea-garden)**
+## **[Poke Life v2](https://github.com/KaneNguyen03/poke-life)**
 
-A cozy idle game for phones in Unity 6 and C#, built by coding agents.
+A 2024 poke bowl ordering app, being rebuilt by coding agents in NestJS, Prisma, PostgreSQL and React 19.
 
-- One GitHub issue is one story and one pull request; a builder agent writes the change and hands over real command output
+- Each section of the build plan is one pull request; a builder agent writes the change and hands over real command output
 
-- A separate Claude Opus agent reviews the diff on its own checkout and posts a verdict; since 28 Nov 2026 the project's merge rule, a process and not branch protection, is green CI plus an approved QA verdict
+- A separate Claude Opus agent reviews the diff on its own checkout and posts a verdict; branch protection requires green CI and a status set only after that review passes
 
 
 
